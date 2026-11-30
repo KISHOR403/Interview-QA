@@ -1,0 +1,37 @@
+Quest Global SDET / Playwright Interview Experience
+
+Here are the questions covered in this interview experience:
+
+L1 — Technical Round
+
+Explain your automation framework structure.
+What is Auto-Wait in Playwright?
+Write JavaScript code to count character occurrences in a string.
+Explain the Agile methodology you follow.
+How do you create effective test data?
+How do you decide bug severity and priority?
+How do you prioritize bugs before a release?
+How do you decide which test cases belong in Smoke vs Regression?
+What is Regression Testing and when do you perform it?
+Explain Boundary Value Analysis with an example.
+How do you handle file upload and download in Playwright?
+
+L2 — Face-to-Face Round
+
+Write pseudocode to convert a date from one format to another.
+What would you do if a developer says, "This bug is not reproducible"?
+How do you decide what to automate and what to test manually?
+Explain your CI/CD execution setup. How do you identify and handle flaky tests?
+Explain your application/project.
+Tell me about a challenging bug you found and how you handled it.
+How do you make automation tests stable and reliable?
+Which AI tools do you use in your day-to-day QA work?
+How are you using MCP servers or Playwright agents in automation?
+What are the limitations of AI tools in testing?
+How do you understand a new application/domain when you join a project?
+How do you ensure there are no critical bugs before a release?
+Which testing metrics do you track?
+
+The interview trend is clear: SDET interviews are moving beyond "Do you know Selenium/Playwright?"
+
+I compiled everything I wish I had when preparing for QA and SDET interviews into a single QA Interview Dossier.
