@@ -1,0 +1,37 @@
+API Testing Interview Questions (3–5 Years Experience)
+
+> API Fundamentals
+1. What is an API, and how does it work?
+2. What is the difference between REST and SOAP APIs?
+3. Explain the HTTP request-response lifecycle.
+4. What are the commonly used HTTP methods?
+5. Difference between PUT and PATCH?
+6. What is idempotency in APIs?
+7. What are path parameters, query parameters, and headers?
+8. What is the difference between 200, 201, 204, and 202 status codes?
+9. What is content negotiation in APIs?
+10. What is HATEOAS?
+
+> API Testing Concepts
+1. What validations would you perform on an API response?
+2. How do you test API error handling?
+3. What are positive and negative API test cases?
+4. How do you validate response time and performance?
+5. What is schema validation?
+6. How do you test APIs with dynamic data?
+7. What challenges have you faced while testing APIs?
+8. How do you handle authentication in API testing?
+9. What is contract testing?
+10. How do you perform database validation for APIs?
+
+> Real-World Scenario Questions
+1. How would you test a Login API?
+2. How would you test a File Upload API?
+3. How would you test a Payment API?
+4. How would you validate data consistency across multiple APIs?
+5. How would you test an API that triggers asynchronous processing?
+6. How would you handle API versioning in tests?
+7. How would you test rate limiting and throttling?
+8. What would you do if an API intermittently returns 500 errors?
+9. How would you automate API testing in CI/CD pipelines?
+10. What API testing framework have you built or worked on, and why was it designed that way?
