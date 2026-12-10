@@ -1,0 +1,30 @@
+𝗤𝗔 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻 𝗶𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄 𝗾𝘂𝗲𝘀𝘁𝗶𝗼𝗻 - 𝗦𝗔𝗣
+
+1. What is the difference between Sanity, Smoke, and Regression Testing?
+2. What is the difference between Assert and Verify in Testing?
+3. What are the essential files for the Cucumber Framework?
+4. What is the difference between Background, Scenario, Scenario Outline, and Step Definition in Cucumber?
+5. Explain the key Cucumber Keywords and their uses.
+6. What are annotations in TestNG, and how are they used?
+7. What are test metrics, and how do they relate to Test-Driven Development (TDD) and Test Management?
+8. What is Utility Testing? Is Utility Testing considered Functional Testing?
+9. What is Functional Testing, and how does it differ from other types of testing?
+10. What is a Traceability Matrix, and how is it used in testing?
+11. How do you handle multiple windows in testing?
+12. Can you explain the Cucumber Framework and its structure?
+13. What is X-ray Tool, and how is it used in testing?
+14. How do you manage test cases and ensure proper documentation?
+15. What are the pre-requisites before executing test cases?
+16. How do you handle window handling, locators, and Selenium architecture?
+17. What is the difference between FindElement and FindElements in Selenium?
+18. How do you work with dropdowns, and how would you select a value without using the Select class?
+19. What are dependency XPaths, and when are they used?
+20. Which features cannot be automated in testing?
+21. What is the difference between Defect, Error, and Failure in software testing?
+22. How do you approach API and Exploratory Testing?
+23. What are the do's and don’ts as a tester?
+24. What are the key differences between the Cucumber Framework and TestNG?
+25. How do you perform browser compatibility testing, and what non-functional testing is required?
+26. What is SDLC, and how does it relate to software testing?
+27. What is test design, and how do you create efficient test cases?
+28. How do you prioritize test cases when you have 100 test cases to execute?
