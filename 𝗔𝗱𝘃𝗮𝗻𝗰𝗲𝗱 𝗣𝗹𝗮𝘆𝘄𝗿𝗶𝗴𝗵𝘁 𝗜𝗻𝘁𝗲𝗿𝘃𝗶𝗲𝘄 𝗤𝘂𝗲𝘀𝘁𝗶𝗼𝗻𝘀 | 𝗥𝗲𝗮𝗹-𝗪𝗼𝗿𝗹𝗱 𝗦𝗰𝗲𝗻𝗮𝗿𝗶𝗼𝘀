@@ -1,0 +1,38 @@
+𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 𝗣𝗹𝗮𝘆𝘄𝗿𝗶𝗴𝗵𝘁 𝗜𝗻𝘁𝗲𝗿𝘃𝗶𝗲𝘄 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 | 𝗥𝗲𝗮𝗹-𝗪𝗼𝗿𝗹𝗱 𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼𝘀
+
+𝗦𝗲𝗰𝘁𝗶𝗼𝗻 𝟭 – 𝗔𝘂𝘁𝗵𝗲𝗻𝘁𝗶𝗰𝗮𝘁𝗶𝗼𝗻 & 𝗦𝗲𝘀𝘀𝗶𝗼𝗻 𝗠𝗮𝗻𝗮𝗴𝗲𝗺𝗲𝗻𝘁
+
+1. How can you reuse an authenticated session across multiple test files without repeating the login process?
+2. How would you detect and recover from an expired authentication token during test execution?
+3. What are the advantages and risks of using shared versus dedicated accounts for parallel tests?
+4. How would you verify role-based permissions for Admin, Manager, and User accounts?
+5. How would you automate an SSO workflow involving redirects across multiple domains?
+
+𝗦𝗲𝗰𝘁𝗶𝗼𝗻 𝟮 – 𝗔𝗣𝗜 𝗧𝗲𝘀𝘁𝗶𝗻𝗴 & 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 𝗜𝗻𝘁𝗲𝗿𝗰𝗲𝗽𝘁𝗶𝗼𝗻
+
+6. How can you create test data through API requests before starting UI tests?
+7. How would you verify the API endpoint, request method, and payload triggered by a Submit action?
+8. Explain the differences between route.continue(), route.fulfill(), and route.abort().
+9. How would you simulate server errors and delayed API responses?
+10. How would you verify application behavior for empty, invalid, or malformed API responses?
+11. What benefits and limitations should you consider when using API mocking?
+
+𝗦𝗲𝗰𝘁𝗶𝗼𝗻 𝟯 – 𝗣𝗮𝗿𝗮𝗹𝗹𝗲𝗹 𝗘𝘅𝗲𝗰𝘂𝘁𝗶𝗼𝗻 & 𝗖𝗜/𝗖𝗗
+
+12. How would you execute more than 500 Playwright tests concurrently while preventing test-data conflicts?
+13. Explain the differences between workers, parallel execution, and test sharding.
+14. What strategies would you use to optimize a slow regression suite?
+15. How would you troubleshoot tests that pass with one worker but fail with eight?
+16. How would you detect CPU, memory, and other resource bottlenecks during large-scale execution?
+17. How can you configure retries while ensuring genuine application defects are not overlooked?
+18. How would you separate smoke tests for pull requests from scheduled regression runs?
+19. How would you protect credentials and environment variables in CI/CD pipelines?
+20. How would you preserve HTML reports, screenshots, traces, and other artifacts when a pipeline fails?
+21. How would you troubleshoot failures that occur in CI but cannot be reproduced locally?
+
+𝗦𝗲𝗰𝘁𝗶𝗼𝗻 𝟰 – 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 𝗙𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸 & 𝗥𝗲𝗮𝗹-𝗪𝗼𝗿𝗹𝗱 𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼𝘀
+
+22. How would you verify session isolation between multiple BrowserContext instances?
+23. How would you test an application when dependent backend services are unavailable or unstable?
+24. How would you build a data-driven framework to execute identical scenarios using different datasets?
+25. What factors would you consider when deciding whether a test belongs in UI automation, API automation, or manual testing?
